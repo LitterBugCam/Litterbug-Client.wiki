@@ -1,6 +1,10 @@
 
    # Register new device
 
+<li>
+        Install Raspbian strech lite on SD card by following this   <a href="https://www.raspberrypi.org/documentation/installation/installing-images/">guide</a>
+
+</li>
 
 <li>
 Configure  your RPI to connect automatically to your WIFI by adding this lines to /etc/network/interfaces:
